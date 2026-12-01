@@ -52,8 +52,10 @@
     },
     {
       "user":{"Name":"GOD4MANY", "SteamID":"76561198328326504","Active" : true,"Reason" : "Racism"}
+    },
+    {
+      "user":{"Name":"Scorpion", "SteamID":"76561199132561488","Active" : true,"Reason" : "Racism"}
     }   
-    
 
   ]
 }
